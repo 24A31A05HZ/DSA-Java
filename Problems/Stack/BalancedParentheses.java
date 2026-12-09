@@ -1,4 +1,4 @@
-package Algorithms.Stack;
+package Problems.Stack;
 import java.util.ArrayDeque;
 import java.util.Deque;
 
