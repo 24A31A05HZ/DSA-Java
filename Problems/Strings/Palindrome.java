@@ -1,4 +1,4 @@
-package Algorithms.Strings;
+package Problems.Strings;
 
 public class Palindrome {
 
