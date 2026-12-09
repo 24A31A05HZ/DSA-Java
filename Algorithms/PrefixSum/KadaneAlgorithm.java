@@ -1,4 +1,4 @@
-package Algorithms.Arrays;
+package Algorithms.PrefixSum;
 
 public class KadaneAlgorithm {
 
