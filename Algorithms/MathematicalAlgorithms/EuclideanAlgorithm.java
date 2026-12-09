@@ -1,7 +1,6 @@
 package Algorithms.MathematicalAlgorithms;
 
 
-
 public class EuclideanAlgorithm {
 
     public static int gcd(int a, int b) {
