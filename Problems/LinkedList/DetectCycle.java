@@ -1,3 +1,6 @@
+package Problems.LinkedList;
+
+
 public class DetectCycle {
 
     static class Node {
